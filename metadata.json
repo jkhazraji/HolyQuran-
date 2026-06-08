@@ -1,0 +1,6 @@
+{
+  "name": "Quran Reciter",
+  "description": "An elegant Quran reciting and reading application with beautiful Arabic typography, English translations, transliterations, multi-reciter audio playback, search, and bookmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
